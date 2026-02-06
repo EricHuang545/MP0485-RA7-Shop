@@ -1,32 +1,32 @@
 package model;
 
-import java.util.Arrays;
+import java.util.ArrayList;
 
 public class Sale {
-	String client;
-	Product[] products;
+	Cliente client;
+	ArrayList<Product> products;
 	Amount amount;
 
-	public Sale(String client, Product[] products, Amount amount) {
+	public Sale(Cliente client, ArrayList<Product> products, Amount amount) {
 		super();
 		this.client = client;
 		this.products = products;
 		this.amount = amount;
 	}
 
-	public String getClient() {
+	public Cliente getClient() {
 		return client;
 	}
 
-	public void setClient(String client) {
+	public void setClient(Cliente client) {
 		this.client = client;
 	}
 
-	public Product[] getProducts() {
+	public ArrayList<Product> getProducts() {
 		return products;
 	}
 
-	public void setProducts(Product[] products) {
+	public void setProducts(ArrayList<Product> products) {
 		this.products = products;
 	}
 
@@ -38,9 +38,8 @@ public class Sale {
 		this.amount = amount;
 	}
 
-	@Override
-	public String toString() {
-		return "Sale [client=" + client + ", products=" + Arrays.toString(products) + ", amount=" + amount + "]";
-	}
-
+    @Override
+    public String toString() {
+        return "Sale{" + "client=" + client + ", products=" + products + ", amount=" + amount + '}';
+    }
 }

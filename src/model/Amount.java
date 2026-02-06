@@ -4,11 +4,13 @@
  */
 package model;
 
+import main.Payable;
+
 /**
  *
  * @author ??
  */
-public class Amount {
+public class Amount{
 
     private double value;
     private String currency = "euro";
