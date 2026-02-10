@@ -275,6 +275,8 @@ public class Shop {
         System.out.println("Venta realizada con exito, total: " + totalAmount);
         if(!cliente.pay(totalAmount)){
             System.out.println("Cliente debe: " + (cliente.getPrecio()- totalAmount.getValue()));
+        } else {
+            cliente.setBalance(new Amount(cliente.getPrecio() - totalAmount.getValue()));
         }
     }
 
